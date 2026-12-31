@@ -14,13 +14,13 @@ spec:
       project: roboshop
       component: mongodb
       tier: db
-    template:
-      metadata:
-        labels:
-          project: roboshop
-          component: mongodb
-          tier: db
-      spec:
-        containers:
-        - name: mongodb
-          image: bharathchandu/mongodb:v1
+  template:
+    metadata:
+      labels:
+        project: roboshop
+        component: mongodb
+        tier: db
+    spec:
+      containers:
+      - name: mongodb
+        image: bharathchandu/mongodb:v1
