@@ -1,0 +1,26 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mongodb
+  namespace: roboshop
+  lables:
+    project: roboshop
+    component: mongodb
+    tier: db
+spec:
+  replicas: 1
+  selector:
+    matchlabels:
+      project: roboshop
+      component: mongodb
+      tier: db
+    template:
+      metadata:
+        labels:
+          project: roboshop
+          component: mongodb
+          tier: db
+      spec:
+        containers:
+        - name: mongodb
+          image: bharathchandu/mongodb:v1
